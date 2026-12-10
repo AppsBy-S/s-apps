@@ -34,7 +34,7 @@ fun rememberSensor(vararg types: Int): Sensor? {
     val context = LocalContext.current
     return remember(*types.toTypedArray()) {
         val manager = context.getSystemService(SensorManager::class.java)
-        types.firstNotNullOfOrNull { manager?.getDefaultSensor(it) }
+        types.asList().firstNotNullOfOrNull { manager?.getDefaultSensor(it) }
     }
 }
 
