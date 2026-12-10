@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gallery</string>
+
+    <!-- Navigation -->
+    <string name="tab_photos">Photos</string>
+    <string name="tab_albums">Albums</string>
+    <string name="back">Back</string>
+
+    <!-- Permissions -->
+    <string name="permission_title">Allow access to photos and videos</string>
+    <string name="permission_body">Gallery shows the photos and videos stored on this device. Nothing leaves your phone.</string>
+    <string name="permission_grant">Allow access</string>
+    <string name="permission_open_settings">Open settings</string>
+    <string name="limited_access_body">Gallery can only see the photos you selected.</string>
+    <string name="limited_access_manage">Manage</string>
+
+    <!-- Grids -->
+    <string name="photos_empty">No photos or videos yet</string>
+    <string name="album_empty">This album is empty</string>
+    <string name="trash">Trash</string>
+    <string name="trash_empty">Trash is empty</string>
+    <string name="trash_hint">Items in the trash are deleted permanently after 30 days.</string>
+    <string name="unknown_album">Internal storage</string>
+    <plurals name="album_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="selected_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+
+    <!-- Actions -->
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_delete_forever">Delete forever</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_clear_selection">Clear selection</string>
+    <string name="action_info">Details</string>
+    <string name="action_play">Play</string>
+    <string name="close">Close</string>
+    <string name="video">Video</string>
+    <string name="load_failed">Can\'t open this file</string>
+
+    <!-- Details -->
+    <string name="info_name">Name</string>
+    <string name="info_date">Date</string>
+    <string name="info_resolution">Resolution</string>
+    <string name="info_size">Size</string>
+    <string name="info_type">Type</string>
+    <string name="info_album">Album</string>
+    <string name="info_duration">Duration</string>
+</resources>

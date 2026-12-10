@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recorder</string>
+
+    <!-- Recorder panel -->
+    <string name="status_ready">Ready to record</string>
+    <string name="status_recording">Recording</string>
+    <string name="status_paused">Paused</string>
+    <string name="action_record">Record</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop and save</string>
+
+    <!-- Recordings list -->
+    <string name="recordings_title">Recordings</string>
+    <string name="recordings_empty">No recordings yet.\nTap the microphone to start.</string>
+    <string name="action_play">Play</string>
+    <string name="action_more">More options</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Dialogs -->
+    <string name="rename_title">Rename recording</string>
+    <string name="rename_label">Name</string>
+    <string name="delete_title">Delete recording?</string>
+    <string name="delete_message">\"%1$s\" will be permanently deleted.</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Messages -->
+    <string name="saved">Recording saved</string>
+    <string name="error_start">Couldn\'t start recording</string>
+    <string name="error_save">Recording was too short or couldn\'t be saved</string>
+    <string name="error_rename">Couldn\'t rename the recording</string>
+    <string name="error_delete">Couldn\'t delete the recording</string>
+    <string name="error_play">Couldn\'t play the recording</string>
+    <string name="mic_permission_needed">Microphone permission is needed to record</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Notification -->
+    <string name="channel_recording">Recording in progress</string>
+    <string name="notification_recording">Recording</string>
+    <string name="notification_paused">Paused · %1$s</string>
+
+    <!-- Default file name; %1$s is the date and time. -->
+    <string name="file_name">Recording %1$s</string>
+</resources>

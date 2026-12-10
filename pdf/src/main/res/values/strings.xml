@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF</string>
+
+    <!-- Home -->
+    <string name="open_file">Open file</string>
+    <string name="recent_files">Recent</string>
+    <string name="recent_empty">No recent files</string>
+    <string name="recent_empty_hint">Open a PDF from here or from any app</string>
+    <string name="recent_remove">Remove from recent</string>
+    <string name="recent_clear">Clear recent</string>
+    <string name="recent_page">Page %1$d of %2$d</string>
+
+    <!-- Viewer -->
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+    <string name="go_to_page">Go to page</string>
+    <string name="page_indicator">%1$d / %2$d</string>
+    <string name="page_number">Page number (1–%1$d)</string>
+    <string name="go">Go</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Password -->
+    <string name="password_title">Password protected</string>
+    <string name="password_hint">Password</string>
+    <string name="password_wrong">Wrong password</string>
+    <string name="open">Open</string>
+
+    <!-- Errors -->
+    <string name="error_not_found">This file no longer exists or can\'t be accessed. Open it again from the file picker.</string>
+    <string name="error_invalid">This file isn\'t a valid PDF or is damaged.</string>
+    <string name="error_password_unsupported">This PDF is password protected. Opening it needs Android 15 or newer.</string>
+    <string name="error_no_app">No app can handle this</string>
+</resources>
