@@ -95,4 +95,4 @@ jobs:
           gh release create "${{ steps.tag.outputs.tag }}" dist/*.apk \
             --target "${GITHUB_SHA}" \
             --title "${{ steps.tag.outputs.title }} ${{ steps.tag.outputs.version }}" \
-            --generate-notes
+            --notes "${{ steps.tag.outputs.title }} ${{ steps.tag.outputs.version }}"
