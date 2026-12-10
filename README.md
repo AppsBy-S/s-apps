@@ -8,12 +8,32 @@ Kotlin, Jetpack Compose and Material 3, all sharing one design system.
 | App | Module | Package | Status |
 | --- | --- | --- | --- |
 | Clock | `apps/clock` | `io.github.appsbys.clock` | Alarms, timer, stopwatch |
+| Notes | `apps/notes` | `io.github.appsbys.notes` | Notes with search, pinning, sharing (Room) |
+| Files | `apps/files` | `io.github.appsbys.files` | File manager: browse, copy, move, rename, delete, share |
+| Gallery | `apps/gallery` | `io.github.appsbys.gallery` | Photos and albums, zoomable viewer, video, share, trash |
+| Recorder | `apps/recorder` | `io.github.appsbys.recorder` | Voice recorder (m4a), pause/resume, works with the screen locked |
+| PDF | `apps/pdf` | `io.github.appsbys.pdf` | PDF viewer: zoom, go to page, recent files, share (on-device PdfRenderer) |
+| Calculator | `apps/calculator` | `io.github.appsbys.calculator` | Exact decimal math, scientific functions, live result, history, copy/paste |
+| Music | `apps/music` | `io.github.appsbys.music` | Music player: songs, albums, artists, folders, queue, background playback (Media3) |
+| Contacts | `apps/contacts` | `io.github.appsbys.contacts` | Contacts: search, A–Z index, favorites, edit, call/SMS/email, vCard import/export |
+| Tools | `apps/tools` | `io.github.appsbys.tools` | Flashlight with brightness and Quick Settings tile, compass, bubble level |
+| Calendar | `apps/calendar` | `io.github.appsbys.calendar` | Month, week, day and agenda views, reminders, device-local calendars, .ics import/export |
 
 ## Structure
 
 ```
 core-design/      Shared theme: colors (with dynamic color), typography, shapes, icons
 apps/clock/       Clock app
+apps/notes/       Notes app
+apps/files/       Files app (needs "All files access")
+apps/gallery/     Gallery app
+apps/recorder/    Recorder app
+apps/pdf/         PDF viewer
+apps/calculator/  Calculator app
+apps/music/       Music player
+apps/contacts/    Contacts app (device-local contacts, vCard import/export)
+apps/tools/       Flashlight, compass and level
+apps/calendar/    Calendar app (device-local calendars, reminders, .ics import/export)
 ```
 
 Every app depends on `:core-design` and wraps its UI in `SAppsTheme { ... }`,
@@ -38,7 +58,9 @@ Debug builds use the package suffix `.debug`, so they can be installed next to a
 
 Every push to `main` builds debug APKs (see the Actions tab, artifact `debug-apks`).
 
-Signed releases are published by pushing a tag named `<app>-v<version>`:
+Signed releases are published from the Actions tab: **Release > Run workflow**,
+type the app (e.g. `clock`) and the version (e.g. `0.1.0`). Alternatively push a
+tag named `<app>-v<version>`:
 
 ```
 git tag clock-v0.1.0
