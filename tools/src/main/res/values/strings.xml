@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tools</string>
+
+    <!-- Navigation -->
+    <string name="tab_flashlight">Flashlight</string>
+    <string name="tab_compass">Compass</string>
+    <string name="tab_level">Level</string>
+
+    <!-- Flashlight -->
+    <string name="tile_flashlight">Flashlight</string>
+    <string name="flashlight_on">On</string>
+    <string name="flashlight_off">Off</string>
+    <string name="flashlight_turn_on">Turn on flashlight</string>
+    <string name="flashlight_turn_off">Turn off flashlight</string>
+    <string name="flashlight_unavailable">This device has no flashlight</string>
+    <string name="flashlight_busy">The camera is in use by another app</string>
+    <string name="flashlight_brightness">Brightness</string>
+    <string name="flashlight_add_tile">Add to Quick Settings</string>
+    <string name="percent">%1$d%%</string>
+
+    <!-- Compass -->
+    <string name="compass_no_sensor">This device has no compass sensor</string>
+    <string name="compass_magnetic_north">Magnetic north</string>
+    <string name="compass_calibrate">Low accuracy. Move your phone in a figure-eight to calibrate the compass.</string>
+    <string name="compass_n">N</string>
+    <string name="compass_e">E</string>
+    <string name="compass_s">S</string>
+    <string name="compass_w">W</string>
+    <string name="direction_n">North</string>
+    <string name="direction_ne">Northeast</string>
+    <string name="direction_e">East</string>
+    <string name="direction_se">Southeast</string>
+    <string name="direction_s">South</string>
+    <string name="direction_sw">Southwest</string>
+    <string name="direction_w">West</string>
+    <string name="direction_nw">Northwest</string>
+
+    <!-- Level -->
+    <string name="level_no_sensor">This device has no accelerometer</string>
+    <string name="level_axes">X %1$s · Y %2$s</string>
+    <string name="level_flat_hint">Lay the phone on a surface</string>
+    <string name="level_edge_hint">Hold the phone against an edge</string>
+    <string name="level_calibrate">Calibrate</string>
+    <string name="level_reset">Reset</string>
+</resources>
