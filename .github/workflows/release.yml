@@ -1,7 +1,18 @@
 name: Release
 
-# Push a tag named <app>-v<version>, e.g. `clock-v0.1.0`, to publish a signed release of that app.
+# Publish a signed release of one app, either:
+# - from the Actions tab: Release > Run workflow, then type the app and version, or
+# - by pushing a tag named <app>-v<version>, e.g. `clock-v0.1.0`.
 on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: 'App folder under apps/ (e.g. clock)'
+        required: true
+        default: clock
+      version:
+        description: 'Version, X.Y.Z (e.g. 0.1.0)'
+        required: true
   push:
     tags: ['*-v*']
 
@@ -16,10 +27,18 @@ jobs:
 
       - name: Parse tag
         id: tag
+        env:
+          INPUT_APP: ${{ inputs.app }}
+          INPUT_VERSION: ${{ inputs.version }}
         run: |
-          TAG="${GITHUB_REF_NAME}"
-          APP="${TAG%-v*}"
-          VERSION="${TAG##*-v}"
+          if [[ "${GITHUB_EVENT_NAME}" == "workflow_dispatch" ]]; then
+            APP="${INPUT_APP}"
+            VERSION="${INPUT_VERSION}"
+          else
+            APP="${GITHUB_REF_NAME%-v*}"
+            VERSION="${GITHUB_REF_NAME##*-v}"
+          fi
+          if [[ ! "${APP}" =~ ^[a-z0-9-]+$ ]]; then echo "::error::Invalid app name"; exit 1; fi
           if [[ ! -d "apps/${APP}" ]]; then echo "::error::No app module apps/${APP}"; exit 1; fi
           if [[ ! "${VERSION}" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+)$ ]]; then echo "::error::Version must be X.Y.Z"; exit 1; fi
           # versionCode = MAJOR*10000 + MINOR*100 + PATCH, so it always increases with the version.
@@ -30,6 +49,7 @@ jobs:
             echo "version=${VERSION}"
             echo "code=${CODE}"
             echo "title=${TITLE}"
+            echo "tag=${APP}-v${VERSION}"
           } >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-java@v4
@@ -72,6 +92,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" dist/*.apk \
+          gh release create "${{ steps.tag.outputs.tag }}" dist/*.apk \
+            --target "${GITHUB_SHA}" \
             --title "${{ steps.tag.outputs.title }} ${{ steps.tag.outputs.version }}" \
             --generate-notes
