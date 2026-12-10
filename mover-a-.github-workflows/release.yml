@@ -1,0 +1,77 @@
+name: Release
+
+# Push a tag named <app>-v<version>, e.g. `clock-v0.1.0`, to publish a signed release of that app.
+on:
+  push:
+    tags: ['*-v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Parse tag
+        id: tag
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          APP="${TAG%-v*}"
+          VERSION="${TAG##*-v}"
+          if [[ ! -d "apps/${APP}" ]]; then echo "::error::No app module apps/${APP}"; exit 1; fi
+          if [[ ! "${VERSION}" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+)$ ]]; then echo "::error::Version must be X.Y.Z"; exit 1; fi
+          # versionCode = MAJOR*10000 + MINOR*100 + PATCH, so it always increases with the version.
+          CODE=$(( BASH_REMATCH[1] * 10000 + BASH_REMATCH[2] * 100 + BASH_REMATCH[3] ))
+          TITLE="$(tr '[:lower:]' '[:upper:]' <<< "${APP:0:1}")${APP:1}"
+          {
+            echo "app=${APP}"
+            echo "version=${VERSION}"
+            echo "code=${CODE}"
+            echo "title=${TITLE}"
+          } >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # Uploads from Windows can drop the executable bit.
+      - run: chmod +x gradlew
+
+      - name: Decode signing key
+        env:
+          SIGNING_KEYSTORE_BASE64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
+        run: |
+          if [[ -z "${SIGNING_KEYSTORE_BASE64}" ]]; then
+            echo "::error::Secret SIGNING_KEYSTORE_BASE64 is not set. See README > Releases."
+            exit 1
+          fi
+          echo "${SIGNING_KEYSTORE_BASE64}" | base64 --decode > "${RUNNER_TEMP}/release.jks"
+
+      - name: Build signed release APK
+        env:
+          SIGNING_KEYSTORE_PATH: ${{ runner.temp }}/release.jks
+          SIGNING_STORE_PASSWORD: ${{ secrets.SIGNING_STORE_PASSWORD }}
+          SIGNING_KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
+          SIGNING_KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
+        run: |
+          ./gradlew ":apps:${{ steps.tag.outputs.app }}:assembleRelease" \
+            -PversionName="${{ steps.tag.outputs.version }}" \
+            -PversionCode="${{ steps.tag.outputs.code }}" \
+            --stacktrace
+          mkdir -p dist
+          cp "apps/${{ steps.tag.outputs.app }}/build/outputs/apk/release/"*-release.apk \
+            "dist/${{ steps.tag.outputs.app }}-${{ steps.tag.outputs.version }}.apk"
+          rm -f "${RUNNER_TEMP}/release.jks"
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" dist/*.apk \
+            --title "${{ steps.tag.outputs.title }} ${{ steps.tag.outputs.version }}" \
+            --generate-notes

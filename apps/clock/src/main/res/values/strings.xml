@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clock</string>
+
+    <!-- Navigation -->
+    <string name="tab_alarms">Alarms</string>
+    <string name="tab_timer">Timer</string>
+    <string name="tab_stopwatch">Stopwatch</string>
+
+    <!-- Alarms -->
+    <string name="alarms_empty">No alarms yet</string>
+    <string name="alarm_add">Add alarm</string>
+    <string name="alarm_delete">Delete alarm</string>
+    <string name="alarm_once">Once</string>
+    <string name="alarm_every_day">Every day</string>
+    <string name="alarm_weekdays">Weekdays</string>
+    <string name="alarm_weekends">Weekends</string>
+    <string name="alarm_label_hint">Label</string>
+    <string name="alarm_default_label">Alarm</string>
+    <string name="alarm_set_for">Alarm set for %1$s from now</string>
+    <string name="time_picker_title">Select time</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="duration_less_than_minute">less than a minute</string>
+
+    <!-- Permissions -->
+    <string name="permission_full_screen_title">Alarms can\'t show on the lock screen</string>
+    <string name="permission_full_screen_body">Allow full-screen notifications so ringing alarms appear over the lock screen.</string>
+    <string name="permission_notifications_title">Notifications are off</string>
+    <string name="permission_notifications_body">Allow notifications so alarms and timers can ring.</string>
+    <string name="permission_open_settings">Open settings</string>
+
+    <!-- Timer -->
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_reset">Reset</string>
+    <string name="timer_add_minute">+1:00</string>
+    <string name="timer_delete_digit">Delete digit</string>
+    <string name="timer_done">Time\'s up</string>
+    <string name="timer_label">Timer</string>
+
+    <!-- Stopwatch -->
+    <string name="stopwatch_start">Start</string>
+    <string name="stopwatch_pause">Pause</string>
+    <string name="stopwatch_lap">Lap</string>
+    <string name="stopwatch_reset">Reset</string>
+    <string name="stopwatch_lap_number">Lap %1$d</string>
+
+    <!-- Ringing -->
+    <string name="ringing_dismiss">Dismiss</string>
+    <string name="ringing_snooze">Snooze</string>
+    <string name="ringing_snoozed_until">Snoozed until %1$s</string>
+    <string name="channel_ringing">Ringing alarms and timers</string>
+    <string name="channel_ringing_description">Shown while an alarm or timer is ringing</string>
+</resources>
