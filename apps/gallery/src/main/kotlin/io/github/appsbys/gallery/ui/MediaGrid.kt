@@ -56,11 +56,11 @@ fun MediaGrid(
     state: LazyGridState = rememberLazyGridState(),
     header: (@Composable () -> Unit)? = null,
 ) {
-    val entries = remember(items, groupByMonth) {
+    val entries: List<GridEntry> = remember(items, groupByMonth) {
         if (!groupByMonth) {
-            items.map { GridEntry.Media(it) }
+            items.map<MediaItem, GridEntry> { GridEntry.Media(it) }
         } else {
-            buildList {
+            buildList<GridEntry> {
                 var month = -1
                 for (item in items) {
                     val key = monthKey(item.dateMs)
