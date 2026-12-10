@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendar</string>
+    <string name="default_calendar_name">Personal</string>
+
+    <!-- Views -->
+    <string name="view_agenda">Agenda</string>
+    <string name="view_day">Day</string>
+    <string name="view_week">Week</string>
+    <string name="view_month">Month</string>
+    <string name="change_view">Change view</string>
+    <string name="menu">Menu</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="all_day">All day</string>
+    <string name="nothing_planned">Nothing planned</string>
+    <string name="no_title">(No title)</string>
+
+    <!-- Drawer -->
+    <string name="calendars">Calendars</string>
+    <string name="new_calendar">New calendar</string>
+    <string name="edit_calendar">Edit calendar</string>
+    <string name="calendar_name">Name</string>
+    <string name="delete_calendar_title">Delete “%1$s”?</string>
+    <string name="delete_calendar_body">The calendar and all its events will be deleted.</string>
+    <string name="calendar_deleted">Calendar deleted</string>
+    <string name="import_ics">Import .ics</string>
+    <string name="export_ics">Export .ics</string>
+
+    <!-- Event -->
+    <string name="new_event">New event</string>
+    <string name="edit_event">Edit event</string>
+    <string name="add_title">Add title</string>
+    <string name="add_location">Add location</string>
+    <string name="add_description">Add description</string>
+    <string name="add_reminder">Add reminder</string>
+    <string name="remove_reminder">Remove reminder</string>
+    <string name="color_calendar">Calendar color</string>
+    <string name="color_custom">Event color</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="share">Share</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="event_saved">Event saved</string>
+    <string name="save_failed">Couldn\'t save the event</string>
+    <string name="event_deleted">Event deleted</string>
+    <string name="delete_event_title">Delete event?</string>
+    <string name="delete_recurring_title">Delete recurring event?</string>
+    <string name="delete_this_event">This event</string>
+    <string name="delete_all_events">All events</string>
+    <string name="no_writable_calendar">There is no calendar to add events to</string>
+    <string name="no_maps_app">No maps app installed</string>
+
+    <!-- Repeat -->
+    <string name="repeat_none">Does not repeat</string>
+    <string name="repeat_daily">Every day</string>
+    <string name="repeat_weekly">Every week</string>
+    <string name="repeat_monthly">Every month</string>
+    <string name="repeat_yearly">Every year</string>
+    <string name="repeat_custom">Custom repeat</string>
+
+    <!-- Reminders -->
+    <string name="channel_reminders">Event reminders</string>
+    <string name="reminder_at_start">At the start of the event</string>
+    <string name="reminder_on_day">On the day at %1$s</string>
+    <plurals name="reminder_minutes">
+        <item quantity="one">%d minute before</item>
+        <item quantity="other">%d minutes before</item>
+    </plurals>
+    <plurals name="reminder_hours">
+        <item quantity="one">%d hour before</item>
+        <item quantity="other">%d hours before</item>
+    </plurals>
+    <plurals name="reminder_days">
+        <item quantity="one">%d day before</item>
+        <item quantity="other">%d days before</item>
+    </plurals>
+    <plurals name="reminder_weeks">
+        <item quantity="one">%d week before</item>
+        <item quantity="other">%d weeks before</item>
+    </plurals>
+    <plurals name="reminder_days_before_at">
+        <item quantity="one">The day before at %2$s</item>
+        <item quantity="other">%1$d days before at %2$s</item>
+    </plurals>
+    <string name="day_all_day">%1$s, all day</string>
+    <string name="day_time_range">%1$s, %2$s – %3$s</string>
+
+    <!-- Import / export -->
+    <plurals name="import_title">
+        <item quantity="one">Import %d event</item>
+        <item quantity="other">Import %d events</item>
+    </plurals>
+    <string name="import_choose_calendar">Add to calendar:</string>
+    <string name="import_action">Import</string>
+    <string name="import_failed">Couldn\'t read the file</string>
+    <string name="import_empty">No events found in the file</string>
+    <string name="export_failed">Couldn\'t export the events</string>
+    <plurals name="events_imported">
+        <item quantity="one">%d event imported</item>
+        <item quantity="other">%d events imported</item>
+    </plurals>
+    <plurals name="events_exported">
+        <item quantity="one">%d event exported</item>
+        <item quantity="other">%d events exported</item>
+    </plurals>
+
+    <!-- Permission -->
+    <string name="permission_title">Calendar access</string>
+    <string name="permission_body">Calendar keeps your events in the calendar storage of this device. Allow access to see and edit them, and notifications for reminders.</string>
+    <string name="permission_grant">Allow</string>
+    <string name="permission_settings">Open app settings</string>
+</resources>

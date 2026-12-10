@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts</string>
+
+    <!-- Permission -->
+    <string name="permission_title">Allow access to contacts</string>
+    <string name="permission_body">Contacts needs permission to read and save the contacts stored on this device. Nothing leaves your device.</string>
+    <string name="permission_grant">Allow</string>
+    <string name="permission_settings">Open app settings</string>
+
+    <!-- List -->
+    <string name="search">Search</string>
+    <string name="search_hint">Search contacts</string>
+    <string name="clear">Clear</string>
+    <string name="back">Back</string>
+    <string name="more_options">More options</string>
+    <string name="import_vcard">Import from .vcf file</string>
+    <string name="export_vcard">Export to .vcf file</string>
+    <string name="new_contact">New contact</string>
+    <string name="favorites">Favorites</string>
+    <string name="no_name">(No name)</string>
+    <string name="empty_title">No contacts yet</string>
+    <string name="empty_body">Tap + to add one, or import a .vcf file from the menu.</string>
+    <string name="no_results">No contacts found</string>
+
+    <!-- Detail -->
+    <string name="favorite">Add to favorites</string>
+    <string name="unfavorite">Remove from favorites</string>
+    <string name="edit">Edit</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete contact?</string>
+    <string name="delete_body">%1$s will be removed from this device.</string>
+    <string name="call">Call</string>
+    <string name="message">Message</string>
+    <string name="email">Email</string>
+    <string name="birthday">Birthday</string>
+    <string name="note">Note</string>
+    <string name="copied">Copied</string>
+    <string name="contact_deleted">Contact deleted</string>
+    <string name="contact_not_found">Contact not found</string>
+    <string name="no_app">No app can open this</string>
+
+    <!-- Editor -->
+    <string name="edit_contact">Edit contact</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="add_photo">Add photo</string>
+    <string name="change_photo">Change photo</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="first_name">First name</string>
+    <string name="last_name">Last name</string>
+    <string name="company">Company</string>
+    <string name="job_title">Job title</string>
+    <string name="phone">Phone</string>
+    <string name="add_phone">Add phone</string>
+    <string name="add_email">Add email</string>
+    <string name="address">Address</string>
+    <string name="add_address">Add address</string>
+    <string name="add_birthday">Add birthday</string>
+    <string name="website">Website</string>
+    <string name="add_website">Add website</string>
+    <string name="remove">Remove</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="nothing_to_save">The contact is empty</string>
+    <string name="error_photo">Couldn\'t open that picture</string>
+    <string name="error_generic">Something went wrong</string>
+
+    <!-- Import / export -->
+    <string name="import_title">Import contacts?</string>
+    <string name="import_body">The contacts in this file will be added to this device.</string>
+    <string name="import_action">Import</string>
+    <string name="import_none">No contacts found in the file</string>
+    <string name="error_import">Couldn\'t read the file</string>
+    <string name="error_export">Couldn\'t write the file</string>
+    <plurals name="imported">
+        <item quantity="one">Imported %d contact</item>
+        <item quantity="other">Imported %d contacts</item>
+    </plurals>
+    <plurals name="exported">
+        <item quantity="one">Exported %d contact</item>
+        <item quantity="other">Exported %d contacts</item>
+    </plurals>
+</resources>

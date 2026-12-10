@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Files</string>
+
+    <!-- Permission -->
+    <string name="permission_title">Allow access to all files</string>
+    <string name="permission_body">Files needs the \"All files access\" permission to browse, copy, move and delete anything in your storage. Nothing leaves your device.</string>
+    <string name="permission_grant">Open settings</string>
+
+    <!-- Browser -->
+    <string name="internal_storage">Internal storage</string>
+    <string name="folder_empty">This folder is empty</string>
+    <string name="navigate_up">Back</string>
+    <string name="storage_volumes">Storage</string>
+    <string name="more_options">More options</string>
+    <string name="sort_by_name">Sort by name</string>
+    <string name="sort_by_date">Sort by date</string>
+    <string name="sort_by_size">Sort by size</string>
+    <string name="show_hidden">Show hidden files</string>
+    <string name="new_folder">New folder</string>
+    <plurals name="folder_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <!-- Selection -->
+    <plurals name="selected_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <string name="clear_selection">Clear selection</string>
+    <string name="select_all">Select all</string>
+    <string name="copy">Copy</string>
+    <string name="move">Move</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="rename">Rename</string>
+    <string name="open_with">Open with</string>
+
+    <!-- Paste bar -->
+    <plurals name="clip_copy">
+        <item quantity="one">Copy %d item here?</item>
+        <item quantity="other">Copy %d items here?</item>
+    </plurals>
+    <plurals name="clip_move">
+        <item quantity="one">Move %d item here?</item>
+        <item quantity="other">Move %d items here?</item>
+    </plurals>
+    <string name="paste_here">Paste here</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Dialogs -->
+    <string name="name_hint">Name</string>
+    <string name="create">Create</string>
+    <string name="error_name_invalid">Invalid name</string>
+    <string name="error_name_exists">Something with this name already exists</string>
+    <plurals name="delete_confirm">
+        <item quantity="one">Delete %d item? This can\'t be undone.</item>
+        <item quantity="other">Delete %d items? This can\'t be undone.</item>
+    </plurals>
+
+    <!-- Messages -->
+    <string name="msg_copied">Copied</string>
+    <string name="msg_moved">Moved</string>
+    <string name="msg_deleted">Deleted</string>
+    <string name="msg_renamed">Renamed</string>
+    <string name="msg_folder_created">Folder created</string>
+    <string name="error_operation">Something went wrong. Some items may not have been processed.</string>
+    <string name="error_into_itself">Can\'t put a folder inside itself</string>
+    <string name="error_no_app">No app can open this file</string>
+</resources>

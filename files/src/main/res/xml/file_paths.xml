@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Files shared or opened with other apps. root-path also covers SD cards and USB drives. -->
+<paths>
+    <external-path name="storage" path="." />
+    <root-path name="root" path="/" />
+</paths>

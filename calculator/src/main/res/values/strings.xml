@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <!-- Top bar -->
+    <string name="scientific">Scientific functions</string>
+    <string name="history">History</string>
+    <string name="more_options">More options</string>
+    <string name="copy_result">Copy result</string>
+    <string name="paste">Paste</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="paste_invalid">Clipboard doesn\'t contain a number or expression</string>
+
+    <!-- Display -->
+    <string name="unit_degrees">DEG</string>
+    <string name="unit_radians">RAD</string>
+    <string name="error_syntax">Invalid expression</string>
+    <string name="error_divide_by_zero">Can\'t divide by zero</string>
+    <string name="error_domain">Not defined</string>
+    <string name="error_overflow">Number too large</string>
+
+    <!-- History -->
+    <string name="history_clear">Clear history</string>
+    <string name="history_empty">No calculations yet</string>
+    <string name="history_use">Use result</string>
+
+    <!-- Keys -->
+    <string name="key_clear">AC</string>
+    <string name="cd_clear">All clear</string>
+    <string name="cd_parentheses">Parentheses</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_divide">Divide</string>
+    <string name="cd_multiply">Multiply</string>
+    <string name="cd_minus">Minus</string>
+    <string name="cd_plus">Plus</string>
+    <string name="cd_point">Decimal point</string>
+    <string name="cd_backspace">Delete. Long press to clear</string>
+    <string name="cd_equals">Equals</string>
+    <string name="cd_inverse">Inverse functions</string>
+    <string name="cd_degrees">Degrees. Tap for radians</string>
+    <string name="cd_radians">Radians. Tap for degrees</string>
+    <string name="cd_sqrt">Square root</string>
+    <string name="cd_power">Power</string>
+    <string name="cd_factorial">Factorial</string>
+    <string name="cd_pi">Pi</string>
+    <string name="cd_e">Euler\'s number</string>
+    <string name="cd_square">Square</string>
+</resources>
